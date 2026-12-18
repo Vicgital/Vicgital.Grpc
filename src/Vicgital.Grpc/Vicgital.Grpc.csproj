@@ -1,10 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	  <TargetFramework>net10.0</TargetFramework>
+	  <TargetFramework>net11.0</TargetFramework>
 	  <AssemblyName>Vicgital.Grpc</AssemblyName>
 	  <PackageId>Vicgital.Grpc</PackageId>
-	  <Version>1.0.0</Version>
+	  <Version>11.0.0</Version>
 	  <Authors>Vicgital</Authors>
 	  <RepositoryUrl>https://github.com/vicgital/Vicgital.Grpc</RepositoryUrl>
 	  <RepositoryType>git</RepositoryType>
@@ -14,12 +14,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-	  <PackageReference Include="FluentValidation" Version="12.1.1" />
-	  <PackageReference Include="Grpc.AspNetCore" Version="2.80.0" />
-	  <PackageReference Include="Grpc.AspNetCore.HealthChecks" Version="2.80.0" />
-	  <PackageReference Include="Grpc.AspNetCore.Server.Reflection" Version="2.80.0" />
-	  <PackageReference Include="Vicgital.Core.Configuration" Version="1.0.0" />
-	  <PackageReference Include="Vicgital.Core.Logging" Version="1.0.0" />
+	  <PackageReference Include="FluentValidation" Version="12.2.0" />
+	  <PackageReference Include="Grpc.AspNetCore" Version="2.85.0" />
+	  <PackageReference Include="Grpc.AspNetCore.HealthChecks" Version="2.85.0" />
+	  <PackageReference Include="Grpc.AspNetCore.Server.Reflection" Version="2.85.0" />
+	  <PackageReference Include="Vicgital.Core.Configuration" Version="11.0.0" />
+	  <PackageReference Include="Vicgital.Core.Logging" Version="11.0.0" />
   </ItemGroup>
 
 </Project>

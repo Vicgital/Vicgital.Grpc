@@ -25,3 +25,4 @@ jobs:
         with:
           startupProject: ${{ env.startupProject }}
           githubPublishPackageToken: ${{ secrets.GITHUB_TOKEN }}
+          dotnetVersion: '11.0.x'
